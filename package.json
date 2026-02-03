@@ -1,0 +1,20 @@
+{
+  "name": "event-discovery-tracking-tool",
+  "version": "1.0.0",
+  "description": "Event Discovery & Tracking Tool - Partial Build",
+  "main": "index.js",
+  "scripts": {
+    "start": "bun run index.js",
+    "scrape": "bun run index.js"
+  },
+  "keywords": ["events", "bookmyshow", "scraping", "tracking"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
